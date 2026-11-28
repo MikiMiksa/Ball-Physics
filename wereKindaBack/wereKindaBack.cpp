@@ -10,9 +10,9 @@
 const unsigned int screen_width = 1000;
 const unsigned int screen_height = 800;
 
-const float gravity = 3600.f;
-const float bounciness = 0.9f;
-const float friction_per_second = 0.62f;
+const float gravity = 3600.f;					//	3600.0f is normal
+const float bounciness = 0.9f;					//	0.9f    is normal
+const float friction_per_second = 0.62f;	//	0.62f   is normal
 
 struct Ball {								//ball struct. Just the structure and what defines a ball here
 	sf::Vector2f position;
